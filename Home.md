@@ -1,5 +1,7 @@
 # Steps taken
 
+- We continuously updated the steps taken in the Wiki
+
 ## Setup of Repository
 
  - We forked the project
