@@ -29,4 +29,4 @@
          - PRs with requested changes are moved to In Progress
          - Merged PRs are moved to Done
  - Clean up issue tags
- - Created Issues for all tasks
+ - Created Issues for all tasks with labels, project, assignees, and the description. 
