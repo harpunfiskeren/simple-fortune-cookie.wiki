@@ -27,5 +27,6 @@
          - Reopened issues are moved to In Progress
          - Closed issues are moved to Done
          - PRs with requested changes are moved to In Progress
-         - Merged PRs are moved to done
+         - Merged PRs are moved to Done
+ - Clean up issue tags
  - Created Issues for all tasks
