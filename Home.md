@@ -30,3 +30,11 @@
          - Merged PRs are moved to Done
  - Clean up issue tags
  - Created Issues for all tasks with labels, project, assignees, and the description. 
+
+## 02 Run App
+
+- On each machine we
+    - Installed go with `sudo apt install golang`
+    - Build the frontend and backend with `go build`
+    - Ran both the frontend and backend with `go run`
+    - Tried out the app.
