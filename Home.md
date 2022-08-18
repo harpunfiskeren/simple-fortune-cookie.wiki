@@ -52,4 +52,4 @@
 
 - Added a new GitHub Action Workflow `deployment.yaml` that builds a docker image for all platforms and pushes it to GitHub Container Registry (we choose this instead of DockerHub to learn how to do it)
 - Added labels to Dockerfiles to auto associate them with the repo they belong to.
-- Fixed an issue syntax with templated environments in GitHub Actions from `${{ COMMIT_SHA }}` to `$COMMIT_SHA`. The first is only used if using environments in string interpolation, e.g., `"This is a string ${{ COMMIT_SHA }} whoo we got some env inside hiieeer"`
+- Fixed a syntax issue with templated environments in GitHub Actions from `${{ COMMIT_SHA }}` to `$COMMIT_SHA`. The first is only used if using environment variables in string interpolation, e.g., `"This is a string ${{ COMMIT_SHA }} whoo we got some env inside hiieeer"`
