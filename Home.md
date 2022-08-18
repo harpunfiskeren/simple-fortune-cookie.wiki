@@ -62,3 +62,4 @@
 - Made all GitHub self-hosted runners run as [services](https://docs.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service), such that they run in the background.
 - Created three scripts to run `docker run` on each machine with self-hosted runners to deploy the cookie app on our dev, staging and prod environments
 - To ensure that other users cannot run actions towards the repo, the self-hosted runner can be limited only to run whitelisted actions or actions within a GitHub owner's namespace.
+    - We solved this by requiring approvals for forking the project
