@@ -47,3 +47,5 @@
 ## 03 Automation
 
 ## 03 Container Registry
+
+- Added a new GitHub Action Workflow `deployment.yaml` that builds a docker image for all platforms and pushes it to GitHub Container Registry (we choose this instead of DockerHub to learn how to do it)
