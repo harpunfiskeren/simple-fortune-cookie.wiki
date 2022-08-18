@@ -34,7 +34,7 @@
 ## 02 Run App
 
 - On each machine we
-    - Installed go with `sudo apt install golang`
+    - Installed go with `sudo apt install golang` or `brew install go`
     - Build the frontend and backend with `go build`
     - Ran both the frontend and backend with `go run`
     - Tried out the app.
