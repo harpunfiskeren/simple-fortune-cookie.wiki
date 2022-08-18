@@ -8,15 +8,14 @@
  - We added contributors
  - We renamed main to trunk to indicate we will work with trunk-based development
  - We set up branch protection rules for the trunk branch
-     - Require PR for merging by 1 other
-     - Require status checks to pass before merging (remember to add these)
+     - Require status checks to pass before merging
      - Require branches to be up to date before merging
      - Require conversation resolution before merging
      - Require linear history
      - Include administrators
  - Changed settings for PRS
      - Enabled issues on the repository
-     - Restrict merging to only allow squash merging and rebase merging
+     - Restrict merging only to allow squash merging and rebase merging
      - Always suggest updating pull request branches
      - Automatically delete head branches
  - Created a Project with the Team Backlog template
