@@ -47,6 +47,7 @@
 ## 03 Automation
 
 - Added a new GitHub Action Workflow `test.yaml`
+- Updated the condition for running the action, so it runs whenever a new pull request is opened, reopened or edited.
 
 ## 03 Container Registry
 
