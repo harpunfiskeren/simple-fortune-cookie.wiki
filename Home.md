@@ -57,6 +57,7 @@
 ## 03 CD
 
 - Created three GitHub self-hosted runners:
-    - One named development-runner with a custom label `development`
-    - One named staging-runner with a custom label `staging`
+    - One named development-runner with a custom label `development` (on inst58.z1)
+    - One named staging-runner with a custom label `staging` (on inst58.z1)
     - One named production-runner with a custom label `production`
+- Made all GitHub self-hoste runners run as services <https://docs.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service>
