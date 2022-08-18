@@ -53,3 +53,10 @@
 
 - Added a new GitHub Action Workflow `deployment.yaml` that builds a docker image for all platforms and pushes it to GitHub Container Registry (we choose this instead of DockerHub to learn how to do it)
 - Added labels to Dockerfiles to auto associate them with the repo they belong to.
+
+## 03 CD
+
+- Created three GitHub self-hosted runners:
+    - One named development-runner with a custom label `development`
+    - One named staging-runner with a custom label `staging`
+    - One named production-runner with a custom label `production`
