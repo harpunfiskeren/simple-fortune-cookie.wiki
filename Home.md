@@ -36,5 +36,5 @@
 - On each machine we
     - Installed go with `sudo apt install golang` or `brew install go`
     - Build the frontend and backend with `go build`
-    - Ran both the frontend and backend with `go run`
+    - Ran both the frontend and backend by running the compiled binary
     - Tried out the app.
