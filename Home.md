@@ -40,8 +40,8 @@
 
 ## 03 Containers
 
-- Added a Dockerfile to `frontend` to build an image `FROM golag:1.19-alpine`
-- Adeed a Dockerfile to `backend` to build an image `FROM golag:1.19-alpine`
+- Added a Dockerfile to `frontend` to build an image `FROM golang:1.19-alpine`
+- Adeed a Dockerfile to `backend` to build an image `FROM golang:1.19-alpine`
 - Added a `docker-compose.yamls`
 
 ## 03 Automation
