@@ -8,8 +8,7 @@
  - We added contributors
  - We renamed main to trunk to indicate we will work with trunk-based development
  - We set up branch protection rules for the trunk branch
-     - Require PR for merging by 2 others
-     - Dismiss stale PRs when new commits are pushed
+     - Require PR for merging by 1 other
      - Require status checks to pass before merging (remember to add these)
      - Require branches to be up to date before merging
      - Require conversation resolution before merging
@@ -38,3 +37,9 @@
     - Build the frontend and backend with `go build`
     - Ran both the frontend and backend by running the compiled binary
     - Tried out the app.
+
+## 03 Containers
+
+- Added a Dockerfile to `frontend` to build an image `FROM golag:1.19-alpine`
+- Adeed a Dockerfile to `backend` to build an image `FROM golag:1.19-alpine`
+- Added a `docker-compose.yamls`
