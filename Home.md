@@ -41,7 +41,7 @@
 
 - Added a Dockerfile to `frontend` to build an image `FROM golang:1.19-alpine`
 - Adeed a Dockerfile to `backend` to build an image `FROM golang:1.19-alpine`
-- Added a `docker-compose.yamls`
+- Added a `docker-compose.yaml`
 
 ## 03 Automation
 
