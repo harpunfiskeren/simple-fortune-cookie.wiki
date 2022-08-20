@@ -84,4 +84,4 @@
 - Set the env variable `REDIS_DNS` to tell the backend what URL the Redis Server is exposed on.
 - Updated the `deployment.yaml` pipeline to use `kubectl apply -f ./manifests/generated` to deploy the apps to Kubernetes instead of deploying to docker with the `ci/deploy.sh` script.
    - As part of this, we substitute the images tags with either trunk (for the development environment) or the version tag (for the staging and production environment)
-- We had a very mystical error with this one. The BACKEND_PORT was not set to its default value of 9000; something set it to the `tcp://CLUSTER_IP:9000`, which fucked up the app in a way where any request sent towards the backend would crash the frontend.
+- We had a very mystical error with this one. If nothing else is set, the BACKEND_PORT is set to a default value of 9000 from the backend go app. Unfortunately, something sets the environment variable to `tcp://CLUSTER_IP:9000` in the container. This fucked up the app in a way where any request sent towards the backend would crash the frontend.
