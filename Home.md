@@ -90,4 +90,4 @@
 
 1. Go to the machine with a deployed app.
 2. Run `kubectl get services`
-3. Copy the URL from the `External IP` (No need to set the port, as we mapped default HTTP port 80 to the containers port)
+3. Copy the `External IP` and use it like so in the browser: `http://{EXTERNAL_IP}/` (No need to set the port, as we mapped default HTTP port 80 to the containers port)
