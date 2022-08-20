@@ -83,3 +83,4 @@
     - Service files to deploy the services that expose the applications internally and to the internet.
 - Set the env variable `REDIS_DNS` to tell the backend what URL the Redis Server is exposed on.
 - Updated the `deployment.yaml` pipeline to use `kubectl apply -f ./manifests/generated` to deploy the apps to Kubernetes instead of deploying to docker with the `ci/deploy.sh` script.
+   - As part of this, we substitute the images tags with either trunk (for the development environment) or the version tag (for the staging and production environment)
