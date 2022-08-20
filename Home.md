@@ -85,9 +85,7 @@
 - Updated the `deployment.yaml` pipeline to use `kubectl apply -f ./manifests/generated` to deploy the apps to Kubernetes instead of deploying to docker with the `ci/deploy.sh` script.
    - As part of this, we substitute the images tags with either trunk (for the development environment) or the version tag (for the staging and production environment)
 - We updated the `health-check.sh` script to test the load balancer URLs spun up by the external AWS LoadBalancer.
-
-> **Warning**
-> We had a very mystical error with this one. If nothing else is set, the BACKEND_PORT is set to a default value of 9000 from the backend go app. Unfortunately, something sets the environment variable to `tcp://CLUSTER_IP:9000` in the container. This fucked up the app in a way where any request sent towards the backend would crash the frontend.
+- We had a very mystical error with this one. If nothing else is set, the BACKEND_PORT is set to a default value of 9000 from the backend go app. Unfortunately, something sets the environment variable to `tcp://CLUSTER_IP:9000` in the container. This fucked up the app in a way where any request sent towards the backend would crash the frontend.
 
 ## Help to find the deployed apps URLs:
 
