@@ -76,9 +76,9 @@
 
 ## 04 Container Orchestration and Database
 
-- Create manifest files to deploy the frontend, backend and Redis to k8s.
+- Added Redis to our `docker-compose.yaml` file.
+- Generated manifest files from our `docker-compose.yaml` file with Kompose.
 - The manifest files consist of:
-    - a `deployment.yaml` file to deploy all required pods.
-    - a `configmap.yaml` file to deploy the configs used for Redis.
-    - a `service.yaml` file to deploy the service with type LoadBalancer, to expose the application to the internet.
-- Set the env variable REDIS_DNS to tell the backend what URL the Redis Server is exposed on.
+    - Deployment files to deploy all required pods.
+    - Service files to deploy the services that expose the applications internally and to the internet.
+- Set the env variable `REDIS_DNS` to tell the backend what URL the Redis Server is exposed on.
