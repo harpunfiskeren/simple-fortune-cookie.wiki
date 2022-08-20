@@ -27,25 +27,25 @@
          - PRs with requested changes are moved to In Progress
          - Merged PRs are moved to Done
  - Clean up issue tags
- - Created Issues for all tasks with labels, project, assignees, and the description. 
+ - Created Issues for all tasks with labels, the project, assignees, and the description. 
 
 ## 02 Run App
 
 - On each machine we
-    - Installed go with `sudo apt install golang` or `brew install go`
-    - Build the frontend and backend with `go build`
+    - Installed go with `sudo apt install golang` or `brew install go`.
+    - Build the frontend and backend with `go build`.
     - Ran both the frontend and backend by running the compiled binary
     - Tried out the app.
 
 ## 03 Containers
 
-- Added a Dockerfile to `frontend` to build an image `FROM golang:1.19-alpine`
-- Adeed a Dockerfile to `backend` to build an image `FROM golang:1.19-alpine`
-- Added a `docker-compose.yaml`
+- Added a Dockerfile to `frontend` to build an image `FROM golang:1.19-alpine`.
+- Added a Dockerfile to `backend` to build an image `FROM golang:1.19-alpine`.
+- Added a `docker-compose.yaml`.
 
 ## 03 Automation
 
-- Added a new GitHub Action Workflow `test.yaml`
+- Added a new GitHub Action Workflow `test.yaml`.
 - Updated the condition for running the action, so it runs whenever a new pull request is opened, reopened or edited.
 
 ## 03 Container Registry
@@ -61,8 +61,8 @@
     - One named production-runner with a custom label `production` (on inst42.z2)
 - Made all GitHub self-hosted runners run as [services](https://docs.github.com/en/actions/hosting-your-own-runners/configuring-the-self-hosted-runner-application-as-a-service), such that they run in the background.
 - Created the `ci/deployment.sh` script to run the `docker-compose.yaml` file with arguments that set the tags. The script is executed with self-hosted runners to deploy the cookie app on our dev (<http://inst58.z1.eficode.academy:8080>), staging (<http://inst41.z2.eficode.academy:8080>) and prod (<http://inst42.z2.eficode.academy:8080>) environments.
-- To ensure that other users cannot run actions towards the repo, the self-hosted runner can be limited only to run whitelisted actions or actions within a GitHub owner's namespace.
-    - We solved this by requiring approvals for forking the project. (forking the project is required for non-contributors to contribute)
+- To ensure that other users cannot run actions towards the repo, the self-hosted runner can be limited to run allowed actions within a GitHub owner's namespace.
+    - We solved this by requiring approvals for forking the project. (forking the project is necessary for non-contributors to contribute)
 
 ## 04 Testing
 
@@ -74,7 +74,7 @@
     - On releases, deploy to the development environment, and if successful, deploy to the staging environment, and after that, the production environment.
 - Updated the `deployment.yaml` pipeline to run the health check after each successful deployment. Fail the pipeline if any check fails.
 
-## 04 Container Orchestration
+## 04 Container Orchestration and Database
 
 - Create manifest files to deploy the frontend, backend and Redis to k8s.
 - The manifest files consist of:
@@ -82,7 +82,3 @@
     - a `configmap.yaml` file to deploy the configs used for Redis.
     - a `service.yaml` file to deploy the service with type LoadBalancer, to expose the application to the internet.
 - Set the env variable REDIS_DNS to tell the backend what URL the Redis Server is exposed on.
-
-## 04 Database
-
-## 04
